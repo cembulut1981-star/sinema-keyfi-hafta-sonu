@@ -103,6 +103,8 @@ import bondFirstLook from "@/assets/remote/bond-first-look.jpg.asset.json";
 import bondVilleneuve from "@/assets/remote/bond-villeneuve.jpg.asset.json";
 import bladeRunner2099Cover from "@/assets/remote/blade-runner-2099-ridley-scott.jpg.asset.json";
 import flagsOfOurFathersCover from "@/assets/remote/flags-of-our-fathers-pluto-tv.jpg.asset.json";
+import behemothCover from "@/assets/remote/behemoth-empire-1.jpg.asset.json";
+import behemothPascal from "@/assets/remote/behemoth-empire-2.jpg.asset.json";
 import longlegsNetflixCover from "@/assets/remote/longlegs-netflix-december.jpg.asset.json";
 
 export type NewsItem = {
@@ -125,6 +127,41 @@ export type NewsItem = {
 };
 
 export const NEWS: NewsItem[] = [
+  {
+    slug: "behemoth-empire-review",
+    addedAt: "2026-11-30",
+    narrated: true,
+    customBadge: "Empire İnceleme",
+    title: "Behemoth! İncelemesi: Tony Gilroy’dan Pedro Pascal’lı Hüzünlü Bir Aile Senfonisi",
+    excerpt: "Andor’un yaratıcısı Tony Gilroy, bu kez usta bir çellistin aile mirasıyla hesaplaşmasını anlatıyor. Empire’a göre Behemoth!, ağır akışına rağmen içten ve zarif bir karakter çalışması: 5 üzerinden 4 yıldız.",
+    image: behemothCover.url,
+    source: "Empire — John Nugent, 30 November 2026 — https://www.empireonline.com/movies/reviews/behemoth/",
+    body: `**Tony Gilroy**’un kariyeri beklenmedik dönüşlerle dolu. Armageddon’un senaryosuna katkı veren isim, The Bourne Identity ile gerilim türünü yeniledi; yönetmenlik ilk filmi Michael Clayton’ı sürükleyici bir hukuk dramına çevirdi; Rogue One’ın ek çekimlerini üstlendi ve ardından Star Wars evreninin belki de en olgun işi olan Andor’u yarattı. **Behemoth!** ile yine vites değiştiriyor: Başrolde bir Mandalorian olsa da bu kez uzak bir galaksiden çok uzakta, derinden hissedilen melankolik bir dram var.
+
+Empire’dan **John Nugent**, filme **5 üzerinden 4 yıldız** veriyor ve onu yavaş ama zarif, ağıt tadında bir portre olarak tanımlıyor.
+
+## Müzik Bir Metafor Olduğunda
+
+İsimdeki ünlem işareti Airplane! ya da Mamma Mia! gibi neşeli bir ton vaat etse de Behemoth! görünürde müzik üzerine, daha doğrusu **Pedro Pascal**’ın canlandırdığı usta çellist **Alex Serian** üzerine bir film. Film müziği kaydeden bir orkestrada çalışan bir müzisyenin gündelik hayatına dair güzel gözlemler içeriyor.
+
+Gilroy’un en zekice buluşlarından biri, Alex’in orkestrasının film içindeki kurmaca bir film için çaldığı müzikleri, kendi filminin gerçek müziği olarak kullanması. Böylece Alex, sanki kendi hayatı için daha coşkulu ve melodramatik bir film müziği çalıyor.
+
+![Behemoth!’ta çellist Alex Serian rolünde Pedro Pascal](${behemothPascal.url})
+
+## Aile, Miras ve Pişmanlık
+
+Yine de film her şeyden önce aile, miras ve hayat üzerine. Bir senfoni ya da sonat gibi bölümlere ayrılan eliptik yapısı, Alex’in hasta annesine bakmak için Los Angeles’a dönüşüyle başlıyor; ardından mekânlar ve zamanlar arasında hiçbir uyarı yapmadan geçiş yapıyor. Seyirciye yer gösteren tek ipuçları, arka plandaki Hillary Clinton kampanya afişleri gibi küçük ayrıntılar.
+
+Pascal, Alex’e sessiz ve derin bir varlık kazandırıyor: ölçülü, hafif şaşkın, konuşmayı çellosuna bırakmayı seven biri. Ailede gömülü pek çok sır var. **Will Arnett**, Tay yemeğine kötü yatırım yapmış podcast’çi ağabeyi; **Hank Azaria** ise kendisi de karmaşık bir müzik efsanesi olan merhum babayı oynuyor.
+
+Gilroy’un babası Pulitzer ödüllü bir oyun yazarıydı. Filmde, yönetmenin bu mirasla hesaplaşma, bir ebeveynin gölgesinden kurtulurken onunla barışma çabası hissediliyor. Pişmanlık da önemli bir tema: Sorry Baby’nin yaratıcısı **Eva Victor**, kaçırılan büyük aşk rolünde parlak bir yan performans sergiliyor. Film ayrıca zehirli bir kuşaklar arası döngünün nasıl kırılabileceğini soruyor.
+
+## Ağır Ama Etkili
+
+Gilroy’un yavaş yanan anlatımı ve zaman zaman araya giren absürt sahnelere rağmen mesafeli üslubu bazı seyircileri zorlayabilir. Bazı öğeler de hafif kalıyor: **Olivia Wilde**’ın kâbus gibi eski sevgili Carol’ı çok komik ama yalnızca nefes aldıran bir figür. Yine de bütününde bu içten karakter çalışması işliyor.
+
+Kasvetli, buruk, hem majör hem minör tonlarda ilerleyen Behemoth!, Gilroy’dan beklenen türden bir beklenmediklik. Mirasın tortusundan kurtulmaya çalışırken onunla yaşamayı da öğrenen bir adamın güzel ve ağıtsı portresi.`,
+  },
   {
     slug: "blade-runner-2099-ridley-scott-series-vision",
     addedAt: "2026-11-26",

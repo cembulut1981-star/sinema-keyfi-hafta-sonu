@@ -184,6 +184,7 @@ describe("Crystal Lake coverage placement", () => {
 
 describe("added dates on the ten newest homepage cards", () => {
   const EXPECTED: Record<string, string> = {
+    "behemoth-empire-review": "2026-11-30",
     "blade-runner-2099-ridley-scott-series-vision": "2026-11-26",
     "flags-of-our-fathers-free-pluto-tv": "2026-11-26",
     "longlegs-netflix-december-2026": "2026-11-26",
@@ -193,7 +194,6 @@ describe("added dates on the ten newest homepage cards", () => {
     "robert-eggers-werwulf-scariest-horror-movie": "2026-11-18",
     "the-body-netflix-coming-of-age-review": "2026-11-14",
     "mike-flanagan-carrie-three-seasons-trilogy-plan": "2026-11-16",
-    "best-star-wars-games-ever-ranked": "2026-11-13",
   };
   const slugOf = (a: Article) =>
     a.newsSlug ?? a.reviewSlug ?? a.listSlug ?? a.musicSlug ?? a.seriesSlug ?? "";

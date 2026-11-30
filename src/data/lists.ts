@@ -2649,7 +2649,6 @@ Klasik atmosfer için **The Wolf Man**, arkadaşlarla korku-komedi gecesi için 
     countdownBadge: "10 oyun seçkisi",
     image: swGamesCover.url,
     source: "Kotaku — May 4, 2026",
-    addedAt: "2026-11-13",
     narrated: true,
     body: `İlk film 1977'de vizyona girdiğinden bu yana yüzlerce Star Wars oyunu yayımlandı. Çoğu iyi; ama bazıları gerçekten, gerçekten iyi — öyle ki Star Wars hayranı olmayan birine bile mükemmelliğini kabul ettiriyor. Bu seçkide tür sınırı yok: yeni ve eski, PC ve konsol, taşınabilir, yeniden yapım ve portlar dahil, kutusunda Star Wars yazan her oyun değerlendirmeye girdi.
 

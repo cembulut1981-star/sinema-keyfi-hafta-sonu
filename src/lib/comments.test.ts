@@ -54,7 +54,7 @@ describe("commented posts", () => {
     assert.equal(isCommentedPost("adam-driver-hunt-for-ben-solo-over"), false);
     assert.equal(isCommentedPost("robert-pattinson-james-bond-casting-analysis"), true);
     assert.equal(isCommentedPost("best-thriller-movies-since-1990-ranked"), false);
-    assert.equal(isCommentedPost("best-star-wars-games-ever-ranked"), true);
+    assert.equal(isCommentedPost("best-star-wars-games-ever-ranked"), false);
     assert.equal(isCommentedPost("crystal-lake-indiewire-review"), false);
     assert.equal(isCommentedPost("best-werewolf-movies"), false);
     assert.equal(isCommentedPost("best-sci-fi-movies-of-2026"), false);

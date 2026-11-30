@@ -3,6 +3,7 @@ import { z } from 'zod';
 // The ten newest Sine-Meta posts, newest first. Comments are open on these only.
 // A newer post joins the list here and in public.comment_threads.
 export const COMMENTED_POST_SLUGS = [
+  'behemoth-empire-review',
   'blade-runner-2099-ridley-scott-series-vision',
   'flags-of-our-fathers-free-pluto-tv',
   'longlegs-netflix-december-2026',
@@ -12,7 +13,6 @@ export const COMMENTED_POST_SLUGS = [
   'robert-eggers-werwulf-scariest-horror-movie',
   'mike-flanagan-carrie-three-seasons-trilogy-plan',
   'the-body-netflix-coming-of-age-review',
-  'best-star-wars-games-ever-ranked',
 ] as const;
 
 export const COMMENT_BODY_MIN = 2;

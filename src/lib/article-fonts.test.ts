@@ -16,7 +16,7 @@ describe("editorial serif bodies on the five newest posts", () => {
         "flags-of-our-fathers-free-pluto-tv",
         "longlegs-netflix-december-2026",
         "best-open-endings-film-history",
-        "patrick-stewart-best-roles",
+        "behemoth-empire-review",
       ].sort(),
     );
   });
