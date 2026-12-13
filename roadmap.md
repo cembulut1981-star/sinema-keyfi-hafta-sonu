@@ -54,3 +54,7 @@
 - [x] Verify both charts, poster loading, source links and desktop/mobile placement.
 - [x] Remove the empty space beneath homepage box-office panels and add distinctive cut-corner frames.
 - [x] Verify the revised homepage layout on desktop and mobile.
+
+- [x] Scan previously used publishers and add three current high-grossing film stories with site-hosted covers.
+- [x] Promote the three new stories to the homepage first row and roll dates, comments and serif bodies forward.
+- [x] Verify homepage order, all three articles, images, and regression tests (92 passing).

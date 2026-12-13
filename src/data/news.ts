@@ -106,6 +106,9 @@ import flagsOfOurFathersCover from "@/assets/remote/flags-of-our-fathers-pluto-t
 import behemothCover from "@/assets/remote/behemoth-empire-1.jpg.asset.json";
 import behemothPascal from "@/assets/remote/behemoth-empire-2.jpg.asset.json";
 import longlegsNetflixCover from "@/assets/remote/longlegs-netflix-december.jpg.asset.json";
+import spiderNetflixCover from "@/assets/remote/spider-man-netflix.jpg.asset.json";
+import hungerBoxOfficeCover from "@/assets/remote/hunger-games-box-office.jpg.asset.json";
+import odysseyPattinsonCover from "@/assets/remote/odyssey-pattinson.jpg.asset.json";
 
 export type NewsItem = {
   slug: string;
@@ -127,6 +130,92 @@ export type NewsItem = {
 };
 
 export const NEWS: NewsItem[] = [
+  {
+    slug: "spider-man-brand-new-day-netflix-december-29",
+    addedAt: "2026-12-14",
+    narrated: true,
+    title: "2,5 Milyar Dolarlık Spider-Man: Brand New Day, 29 Aralık’ta Netflix’e Geliyor",
+    excerpt: "Tom Holland’ın gişe devi sinemalara ek sahnelerle dönerken, Netflix gösterimi için de tarih belli oldu. Peter Parker’ın yeni macerası yılın son günlerinde ev ekranlarına taşınıyor.",
+    image: spiderNetflixCover.url,
+    source: "Collider — Adam Blevins, December 12, 2026 — https://collider.com/spider-man-brand-new-day-netflix-release-date-december-29-2026/",
+    body: `**Spider-Man: Brand New Day**, dünya çapında **2,5 milyar doların üzerinde** hasılata ulaşmasının ardından yeni bir izleyici dalgasına hazırlanıyor. Collider’ın 12 Aralık tarihli haberine göre, **Tom Holland**’ın başrolündeki filmin Netflix gösterimi **29 Aralık 2026** için duyuruldu. Bu tarih, filmin sinema yolculuğunu yıl sonunda evde izleme seçeneğiyle tamamlıyor; ancak Netflix Türkiye kataloğu için aynı gün erişim doğrulanmış değil.
+
+## Gişe Başarısından Yeni Gösterime
+
+Marvel ve Sony, filmin büyük gişe başarısını yeniden gösterimle değerlendirdi. Sinemalara dönen sürüm, yeni görüntülerin yanı sıra **Doctor Strange ve Wong** üzerinden Avengers: Doomsday’e uzanan bir bağlantı da içeriyor. Netflix’e gelecek kopyanın bu genişletilmiş sürüm olduğu ise kaynak haberde açıklanmıyor; iki gösterimi aynı kabul etmemek gerekiyor.
+
+Bu dönüş, Spider-Man’in yalnızca ilk hafta sonuna dayanan bir başarı olmadığını gösteriyor. İzleyiciyle kurulan bağ, film gösterimden çıktıktan sonra da yeni sahneler ve başka bir büyük Marvel hikâyesine açılan kapıyla canlı tutuluyor. 29 Aralık’taki dijital adım, filmi kaçıranlar kadar yeniden izlemek isteyenler için de önemli.
+
+## Peter Parker Bu Kez Yalnız
+
+**Destin Daniel Cretton**’ın yönettiği film, No Way Home’un ardından sevdikleri tarafından unutulmuş bir Peter Parker’ı izliyor. Kendi başına yaşayan Peter, hayatını Spider-Man olmaya adarken yükselen suç dalgasıyla ve onu tehdit eden fiziksel bir değişimle karşı karşıya kalıyor.
+
+Hikâyenin çekiciliği yalnızca daha büyük çatışmalarda değil: Herkesin tanıdığı bir kahramanın, maskesinin ardında kimsenin hatırlamadığı bir insana dönüşmesinde. Bu yalnızlık, serinin sorumluluk fikrine farklı bir ağırlık kazandırıyor ve gişe ölçeğindeki gösterinin merkezinde kişisel bir mesele tutuyor.
+
+## Marvel İçin Yoğun Bir Aralık
+
+Netflix tarihi, **18 Aralık’ta vizyona girmesi planlanan Avengers: Doomsday**’in hemen sonrasına denk geliyor. Böylece sinemadaki yeni buluşmayla evdeki Spider-Man gösterimi aynı ayda izleyiciye ulaşacak.
+
+Buradaki hasılat rakamı **12 Aralık 2026 tarihli kaynak haberin** aktardığı toplamdır; canlı gişe sayacı değildir. Türkiye’de izlemek isteyenler için son kontrol noktası ise yerel Netflix kataloğu: Duyurulan tarih, her ülkede aynı lisans takviminin işleyeceği anlamına gelmiyor.`,
+  },
+  {
+    slug: "hunger-games-sunrise-on-the-reaping-554-million-box-office",
+    addedAt: "2026-12-14",
+    narrated: true,
+    title: "Açlık Oyunları 554,8 Milyon Dolara Ulaştı: Haymitch’in Hikâyesi Gişede Gücünü Koruyor",
+    excerpt: "Sunrise on the Reaping, dördüncü hafta sonunda dünya çapında 554,8 milyon doları gördü. Kuzey Amerika’da liderliği kaybetse de üç haftalık zirve serisinin ardından güçlü bir toplam elde etti.",
+    image: hungerBoxOfficeCover.url,
+    source: "Variety — Rebecca Rubin, December 13, 2026 — https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/",
+    body: `**The Hunger Games: Sunrise on the Reaping**, vizyondaki dördüncü hafta sonunda dünya çapında **554,8 milyon dolar** hasılata ulaştı. Variety’nin **13 Aralık 2026** tarihli raporuna göre filmin Kuzey Amerika toplamı **289 milyon dolar**. Üç hafta boyunca bölgenin gişe lideri olan yapım, bu hafta zirveyi kaybetti; fakat devam eden performansı, Panem’e duyulan ilginin hâlâ güçlü olduğunu gösteriyor.
+
+## Liderlik Gitti, Güçlü Toplam Kaldı
+
+Sunrise on the Reaping, dördüncü hafta sonunda Kuzey Amerika’daki **3.405 salondan 13,1 milyon dolar** topladı. Yeni gösterime giren **Zero A. D.: The Birth of Christ** ise **14 milyon dolarlık** açılışla birinci sırayı aldı. Aradaki dar fark, Açlık Oyunları’nın gösteriminin bu aşamasında bile yarışın içinde kaldığını ortaya koyuyor.
+
+Tek bir hafta sonunun sıralamasıyla filmin bütün yolculuğunu karıştırmamak gerekiyor. Yeni bir filmin açılışı, dört haftadır gösterimde olan bir yapımı geride bırakabilir; buna rağmen eski filmin toplamı ve izleyici devamlılığı daha büyük başarı hikâyesini anlatabilir. Burada dikkat çeken sayı, ilk sıradan çok yarım milyar doları geçen küresel hasılat.
+
+## Haymitch’e Dönüş Neden İlgi Çekiyor?
+
+**Francis Lawrence**’ın yönettiği ön hikâye, asıl Açlık Oyunları serisinin yaklaşık çeyrek yüzyıl öncesine gidiyor ve **Haymitch Abernathy**’nin gençliğine odaklanıyor. **Joseph Zada**’nın canlandırdığı Haymitch’in İkinci Çeyrek Asır Oyunları’na katılması, izleyicinin tanıdığı bir karakterin geçmişine yeni bir giriş noktası sunuyor.
+
+Bu tercih, yalnızca tanıdık bir evrene geri dönmekten daha fazlasını vaat ediyor. Sonraki hikâyede alaycı ve yıpranmış bir mentor olarak gördüğümüz kişinin o hâle nasıl geldiği, serinin şiddet ve iktidar meselelerini kişisel bir hikâyeye bağlama fırsatı yaratıyor. Filmin gişe başarısı da bu geçmişe duyulan merakın geniş bir kitleye ulaştığını düşündürüyor.
+
+## Büyük Aralık Yarışından Önce
+
+Kaynak raporda, Kuzey Amerika’nın toplam hafta sonu bilet satışları **67 milyon dolar** olarak aktarılıyor. Bu sakin tablo, **18 Aralık için planlanan Dune: Part III ve Avengers: Doomsday** gösterimleri öncesine denk geliyor. Yeni büyük yapımların gelişi, hem salon paylaşımını hem izleyicinin tercihlerini değiştirebilir.
+
+**554,8 milyon dolarlık** rakam, 13 Aralık tarihli raporun fotoğrafıdır; filmin nihai hasılatı ya da bugünden sonra değişmeyecek bir toplam değildir. Ancak mevcut veriler şunu açık biçimde gösteriyor: Haymitch’in hikâyesi, Açlık Oyunları markasını gişede hâlâ güçlü tutuyor.`,
+  },
+  {
+    slug: "the-odyssey-nolan-pattinson-beggars-line-1-8-billion",
+    addedAt: "2026-12-14",
+    narrated: true,
+    title: "1,8 Milyar Dolarlık The Odyssey’deki Pattinson Repliğine Nolan’dan Övgü",
+    excerpt: "Robert Pattinson’ın Antinous olarak söylediği o öfkeli replik, The Odyssey’nin unutulmaz anlarından biri oldu. Christopher Nolan, sahnenin neden işe yaradığını ve senaryoda neyin değiştiğini anlattı.",
+    image: odysseyPattinsonCover.url,
+    source: "Empire — Ben Travis, December 10, 2026 — https://www.empireonline.com/movies/news/the-odyssey-christopher-nolan-instantly-loved-robert-pattinson-beggars-line-exclusive/",
+    body: `**Christopher Nolan**’ın **The Odyssey** filmi, Empire’ın **10 Aralık 2026** tarihli haberinde aktarılan **1,8 milyar dolarlık** dünya gişesiyle yılın büyük sinema olaylarından biri. Ancak yönetmenin son açıklamalarında odak, devasa ölçekli sahnelerden çok **Robert Pattinson**’ın tek bir repliği söyleyişine kayıyor.
+
+Pattinson’ın canlandırdığı **Antinous**, Odysseus’un yokluğunda tahtı ele geçirmeyi arzulayan bir karakter. Saraydaki dilencilerin uzaklaştırılmasını istediği öfkeli an, karakterin kibrini ve sabırsızlığını bir arada görünür kılıyor. Nolan, oyuncunun bu yorumu daha ilk anda kendisini etkilediğini söylüyor.
+
+## Bir Replik, Çatlayan Bir Maske
+
+Nolan’ın açıklamasına göre sahnenin gücü, Antinous’un kendinden emin görünüşünün ne kadar kırılgan olduğunu açığa çıkarmasında. Öfke yükselirken karakterin kontrolü kısa süreliğine kayboluyor; Pattinson da bu çatlağı gösterişli bir nutuktan çok sesindeki huzursuzlukla belirginleştiriyor.
+
+Bu, büyük bir destanda küçük oyunculuk kararlarının ne kadar etkili olabileceğine iyi bir örnek. Mitolojik yaratıklar ve görkemli mekânlar akılda kalıcı olabilir; ama bir karakterin maskesini düşüren birkaç saniye de filmin en çok konuşulan anına dönüşebilir.
+
+## Senaryoda Tekildi, Filmde Çoğul Oldu
+
+Yönetmen, repliğin yazılı hâlinde **tek bir dilenciden** söz edildiğini doğruluyor. Çekilen sahnede ise saray basamaklarındaki dilenciler, Homeros’un şiirindeki yapıya yaklaşan bir **koro** gibi ele alınmış. Bu nedenle ifade çoğula çevrilmiş.
+
+Değişiklik küçük görünse de sahnenin yönünü etkiliyor: Antinous’un öfkesi tek bir kişiye değil, varlıklarıyla onun davranışını görünür kılan bir topluluğa yöneliyor. Nolan’ın anlattığı ayrıntı, popülerleşen bir repliğin yalnızca doğaçlama enerjisinden değil, sahnenin kurulumundan da beslendiğini gösteriyor.
+
+## Gişe Devinden Kültür Olayına
+
+Empire, The Odyssey’yi **2026’nın en iyi filmi** seçtiğini de belirtiyor. Haberde Cyclops, Circe ve Hades bölümleriyle Odysseus’un eve dönüşü, filmin öne çıkan anları arasında sayılıyor. Pattinson’ın sahnesinin bu büyük gösterinin içinden sıyrılması, filmin yalnızca görsel ölçeğiyle hatırlanmadığına işaret ediyor.
+
+Nolan ayrıca Truva atı ve IMAX kamera biçimindeki patlamış mısır kovalarını sakladığını anlatıyor. Bir yanda milyar dolarlık gişe, diğer yanda bir replik ve sinema hatıraları: The Odyssey’nin etkisi, perdedeki hikâyenin dışına da taşıyor. Buradaki **1,8 milyar dolar**, kaynak haberin tarihli toplamı; canlı gişe verisi değil.`,
+  },
   {
     slug: "behemoth-empire-review",
     addedAt: "2026-11-30",
@@ -292,7 +381,6 @@ Yine de geleneksel olarak Bond, etrafındaki renkli kötü adamların ve kadınl
   },
   {
     slug: "robert-eggers-werwulf-scariest-horror-movie",
-    addedAt: "2026-11-18",
     narrated: true,
     title: "Robert Eggers, Werwulf İçin “Yazabileceğim En Korkunç Filmi” Hedefledi: “Fiziksel Olarak Hasta Hissettim”",
     excerpt: "Nosferatu’nun ardından kurt adam korkusu Werwulf’u hazırlayan Robert Eggers, yeni filminin kariyerinin en karanlık işi olduğunu söylüyor. Aaron Taylor-Johnson ise rol için kendinden kopmak zorunda kaldı.",
@@ -318,7 +406,6 @@ Filmde Taylor-Johnson'a **Lily-Rose Depp** eşlik ediyor; Depp, Eggers'la Nosfer
   },
   {
     slug: "mike-flanagan-carrie-three-seasons-trilogy-plan",
-    addedAt: "2026-11-16",
     narrated: true,
     title: "Mike Flanagan’ın Carrie Hayali: Dizi Üç Sezonluk Bir Üçlemeye Dönüşebilir",
     excerpt: "Carrie’nin yaratıcısı Mike Flanagan, “rüya senaryosunun” üç sezonluk bir üçleme olduğunu söyledi. Stephen King’in onayını alan yönetmen, hikâyeyi romanın ötesine taşımak istiyor.",

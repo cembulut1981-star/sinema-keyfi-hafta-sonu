@@ -191,9 +191,9 @@ describe("added dates on the ten newest homepage cards", () => {
     "best-open-endings-film-history": "2026-11-23",
     "patrick-stewart-best-roles": "2026-11-22",
     "robert-pattinson-james-bond-casting-analysis": "2026-11-20",
-    "robert-eggers-werwulf-scariest-horror-movie": "2026-11-18",
-    "the-body-netflix-coming-of-age-review": "2026-11-14",
-    "mike-flanagan-carrie-three-seasons-trilogy-plan": "2026-11-16",
+    "spider-man-brand-new-day-netflix-december-29": "2026-12-14",
+    "hunger-games-sunrise-on-the-reaping-554-million-box-office": "2026-12-14",
+    "the-odyssey-nolan-pattinson-beggars-line-1-8-billion": "2026-12-14",
   };
   const slugOf = (a: Article) =>
     a.newsSlug ?? a.reviewSlug ?? a.listSlug ?? a.musicSlug ?? a.seriesSlug ?? "";

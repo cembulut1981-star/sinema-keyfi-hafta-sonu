@@ -3,6 +3,9 @@ import { z } from 'zod';
 // The ten newest Sine-Meta posts, newest first. Comments are open on these only.
 // A newer post joins the list here and in public.comment_threads.
 export const COMMENTED_POST_SLUGS = [
+  'spider-man-brand-new-day-netflix-december-29',
+  'hunger-games-sunrise-on-the-reaping-554-million-box-office',
+  'the-odyssey-nolan-pattinson-beggars-line-1-8-billion',
   'behemoth-empire-review',
   'blade-runner-2099-ridley-scott-series-vision',
   'flags-of-our-fathers-free-pluto-tv',
@@ -10,9 +13,6 @@ export const COMMENTED_POST_SLUGS = [
   'best-open-endings-film-history',
   'patrick-stewart-best-roles',
   'robert-pattinson-james-bond-casting-analysis',
-  'robert-eggers-werwulf-scariest-horror-movie',
-  'mike-flanagan-carrie-three-seasons-trilogy-plan',
-  'the-body-netflix-coming-of-age-review',
 ] as const;
 
 export const COMMENT_BODY_MIN = 2;

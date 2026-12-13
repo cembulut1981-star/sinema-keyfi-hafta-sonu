@@ -13,12 +13,12 @@ const nocturne = article(7, "nocturne-apple-tv-stephen-graham-review");
 const incoming = Array.from({ length: 12 }, (_, i) => article(20 + i));
 const sides = [article(3), article(4), article(5), article(6)];
 
-test("requested Crystal Lake review is the first row's lead even with new automated news", () => {
+test("requested Spider-Man news is the first row's lead even with new automated news", () => {
   const crystalLake = findArticleBySlug(ARTICLES, HOMEPAGE_FEATURED_REVIEW_SLUG);
   assert.ok(crystalLake);
   const { rows } = homepageLeadRows(crystalLake, metallica, nocturne, sides, incoming, ARTICLES);
-  assert.equal(rows[0].center.listSlug, "best-open-endings-film-history");
-  assert.equal(rows.flatMap((row) => [row.center, ...row.sides]).filter((item) => item.listSlug === "best-open-endings-film-history").length, 1);
+  assert.equal(rows[0].center.newsSlug, "spider-man-brand-new-day-netflix-december-29");
+  assert.equal(rows.flatMap((row) => [row.center, ...row.sides]).filter((item) => item.newsSlug === "spider-man-brand-new-day-netflix-december-29").length, 1);
 });
 
 test("Metallica moves exactly one homepage row down", () => {
@@ -33,10 +33,11 @@ test("Nocturne takes the third lead row without displacing the first two", () =>
   assert.equal(rows[1].center.reviewSlug, "metallica-life-burns-faster-sphere-review");
 });
 
-test("the Star Wars games list takes the top row slot Kırmızı Fenerler held", () => {
+test("the two new film stories take the first compact slots", () => {
   const topRow = HOMEPAGE_TOP_ROW_SLUGS.map((slug) => findArticleBySlug(ARTICLES, slug));
   assert.ok(topRow.every(Boolean), "every top-row slug must resolve to a story");
-  assert.equal(topRow.filter((a) => a!.listSlug === HOMEPAGE_TOP_ROW_LIST_SLUG).length, 1);
+  assert.equal(topRow[0]?.newsSlug, "hunger-games-sunrise-on-the-reaping-554-million-box-office");
+  assert.equal(topRow[1]?.newsSlug, "the-odyssey-nolan-pattinson-beggars-line-1-8-billion");
   assert.equal(topRow.some((a) => a!.newsSlug === HOMEPAGE_FEED_SWAP_SLUG), false);
 });
 

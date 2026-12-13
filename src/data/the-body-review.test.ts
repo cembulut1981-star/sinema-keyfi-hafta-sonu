@@ -16,14 +16,14 @@ test("The Body is reserved as a full-width story immediately after the first lea
   assert.equal(card.reviewSlug, "the-body-netflix-coming-of-age-review");
 });
 
-test("new review has the real added date and the newest-card date set stays at ten", () => {
+test("older review leaves the newest-card date set, which stays at ten", () => {
   const review = REVIEWS.find((item) => item.slug === HOMEPAGE_TOP_FEATURE_SLUG);
   assert.ok(review);
-  assert.equal(review.addedAt, "2026-11-14");
+  assert.equal(review.addedAt, undefined);
   assert.equal([...REVIEWS, ...NEWS, ...LISTS].filter((item) => item.addedAt).length, 10);
 });
 
-test("The Body uses existing narration and newest-post comments", () => {
+test("The Body keeps narration but leaves the newest-post comments", () => {
   assert.equal(isNarrated("the-body-netflix-coming-of-age-review"), true);
-  assert.equal(isCommentedPost("the-body-netflix-coming-of-age-review"), true);
+  assert.equal(isCommentedPost("the-body-netflix-coming-of-age-review"), false);
 });

@@ -93,7 +93,6 @@ export type Review = {
 export const REVIEWS: Review[] = [
   {
     slug: "the-body-netflix-coming-of-age-review",
-    addedAt: "2026-11-14",
     narrated: true,
     origTitle: "The Body",
     title: "The Body İncelemesi: Netflix’te Lise Rekabeti, Karanlık Ritüeller ve 2004 Nostaljisi",

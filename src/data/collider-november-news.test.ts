@@ -21,7 +21,7 @@ describe("three requested Collider news cards", () => {
       assert.ok(article.image.startsWith("/__l5e/assets-v1/"));
     });
   }
-  test("Behemoth leads the compact slots, followed by two Collider cards", () => {
-    assert.deepEqual(HOMEPAGE_TOP_ROW_SLUGS.slice(0, 3), ["behemoth-empire-review", ...slugs.slice(0, 2)]);
+  test("Behemoth and Blade Runner remain in the first row after the new film stories", () => {
+    assert.deepEqual(HOMEPAGE_TOP_ROW_SLUGS.slice(2), ["behemoth-empire-review", slugs[0]]);
   });
 });

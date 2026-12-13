@@ -13,9 +13,9 @@ describe("editorial serif bodies on the five newest posts", () => {
       [...SERIF_BODY_SLUGS].sort(),
       [
         "blade-runner-2099-ridley-scott-series-vision",
-        "flags-of-our-fathers-free-pluto-tv",
-        "longlegs-netflix-december-2026",
-        "best-open-endings-film-history",
+        "spider-man-brand-new-day-netflix-december-29",
+        "hunger-games-sunrise-on-the-reaping-554-million-box-office",
+        "the-odyssey-nolan-pattinson-beggars-line-1-8-billion",
         "behemoth-empire-review",
       ].sort(),
     );

@@ -43,7 +43,7 @@ describe("commented posts", () => {
   });
 
   test("older posts stay closed to comments", () => {
-    assert.equal(isCommentedPost("the-body-netflix-coming-of-age-review"), true);
+    assert.equal(isCommentedPost("the-body-netflix-coming-of-age-review"), false);
     assert.equal(isCommentedPost("gog-explains-how-one-of-the-most-important-pc-games-22a8b5e9"), false);
     assert.equal(isCommentedPost("stranger-things-other-worlds-prequel-2028-teaser"), false);
     assert.equal(isCommentedPost("rings-of-power-season-3-empire-review"), false);

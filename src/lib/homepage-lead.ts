@@ -1,19 +1,19 @@
 import type { Article } from "@/data/articles";
 
-export const HOMEPAGE_FEATURED_REVIEW_SLUG = "best-open-endings-film-history";
+export const HOMEPAGE_FEATURED_REVIEW_SLUG = "spider-man-brand-new-day-netflix-december-29";
 // A separately rendered full-width story, never in the feed.
 export const HOMEPAGE_TOP_FEATURE_SLUG = "the-body-netflix-coming-of-age-review";
 export const HOMEPAGE_FEATURE_AFTER_LEAD_ROW = 0;
 
-// The list promoted into the top row's fourth small-card slot.
+// Keep the legacy list/feed exchange anchor independent of top-row choices.
 export const HOMEPAGE_TOP_ROW_LIST_SLUG = "best-star-wars-games-ever-ranked";
 
 // The four small cards shown beside the top row's lead story, in shown order.
 export const HOMEPAGE_TOP_ROW_SLUGS = [
+  "hunger-games-sunrise-on-the-reaping-554-million-box-office",
+  "the-odyssey-nolan-pattinson-beggars-line-1-8-billion",
   "behemoth-empire-review",
   "blade-runner-2099-ridley-scott-series-vision",
-  "flags-of-our-fathers-free-pluto-tv",
-  HOMEPAGE_TOP_ROW_LIST_SLUG,
 ];
 
 // Kırmızı Fenerler gave its top-row slot to the Star Wars games list and drops
