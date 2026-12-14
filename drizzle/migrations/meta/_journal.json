@@ -57,6 +57,13 @@
       "when": 1796059010270,
       "tag": "0007_open_behemoth_comments",
       "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1797269652180,
+      "tag": "0008_restrict_comment_reads_to_open_threads",
+      "breakpoints": true
     }
   ]
 }

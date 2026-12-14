@@ -21,6 +21,7 @@ export type Database = {
           slug: string
           uri: string | null
         }
+        ComputedFields: never
         Insert: {
           category?: string | null
           posted_at?: string
@@ -40,6 +41,7 @@ export type Database = {
           opened_at: string
           post_slug: string
         }
+        ComputedFields: never
         Insert: {
           opened_at?: string
           post_slug: string
@@ -60,6 +62,7 @@ export type Database = {
           post_slug: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string
           body: string
@@ -102,6 +105,7 @@ export type Database = {
           pause_kind: string | null
           paused: boolean
         }
+        ComputedFields: never
         Insert: {
           enabled?: boolean
           id?: number
@@ -151,6 +155,7 @@ export type Database = {
           status: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           approved_at?: string | null
           approved_by?: string | null
@@ -199,6 +204,7 @@ export type Database = {
           display_name: string
           id: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string
           display_name?: string
@@ -217,6 +223,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
