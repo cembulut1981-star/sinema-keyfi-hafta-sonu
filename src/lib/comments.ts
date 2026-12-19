@@ -3,6 +3,7 @@ import { z } from 'zod';
 // The ten newest Sine-Meta posts, newest first. Comments are open on these only.
 // A newer post joins the list here and in public.comment_threads.
 export const COMMENTED_POST_SLUGS = [
+  'empire-best-movies-2026-top-20',
   'spider-man-brand-new-day-netflix-december-29',
   'hunger-games-sunrise-on-the-reaping-554-million-box-office',
   'the-odyssey-nolan-pattinson-beggars-line-1-8-billion',
@@ -12,7 +13,6 @@ export const COMMENTED_POST_SLUGS = [
   'longlegs-netflix-december-2026',
   'best-open-endings-film-history',
   'patrick-stewart-best-roles',
-  'robert-pattinson-james-bond-casting-analysis',
 ] as const;
 
 export const COMMENT_BODY_MIN = 2;

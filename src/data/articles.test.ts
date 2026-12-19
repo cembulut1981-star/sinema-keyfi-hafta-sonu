@@ -184,13 +184,13 @@ describe("Crystal Lake coverage placement", () => {
 
 describe("added dates on the ten newest homepage cards", () => {
   const EXPECTED: Record<string, string> = {
+    "empire-best-movies-2026-top-20": "2026-12-19",
     "behemoth-empire-review": "2026-11-30",
     "blade-runner-2099-ridley-scott-series-vision": "2026-11-26",
     "flags-of-our-fathers-free-pluto-tv": "2026-11-26",
     "longlegs-netflix-december-2026": "2026-11-26",
     "best-open-endings-film-history": "2026-11-23",
     "patrick-stewart-best-roles": "2026-11-22",
-    "robert-pattinson-james-bond-casting-analysis": "2026-11-20",
     "spider-man-brand-new-day-netflix-december-29": "2026-12-14",
     "hunger-games-sunrise-on-the-reaping-554-million-box-office": "2026-12-14",
     "the-odyssey-nolan-pattinson-beggars-line-1-8-billion": "2026-12-14",

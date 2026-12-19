@@ -28,6 +28,7 @@ const NUMBERED_RANKING_SLUGS = new Set([
   "best-thriller-movies-since-1990-ranked",
   "best-star-wars-games-ever-ranked",
   "best-open-endings-film-history",
+  "empire-best-movies-2026-top-20",
 ]);
 
 export const Route = createFileRoute("/liste/$slug")({

@@ -21,7 +21,8 @@ describe("three requested Collider news cards", () => {
       assert.ok(article.image.startsWith("/__l5e/assets-v1/"));
     });
   }
-  test("Behemoth and Blade Runner remain in the first row after the new film stories", () => {
-    assert.deepEqual(HOMEPAGE_TOP_ROW_SLUGS.slice(2), ["behemoth-empire-review", slugs[0]]);
+  test("Behemoth stays in the first row while Blade Runner returns to the feed", () => {
+    assert.equal(HOMEPAGE_TOP_ROW_SLUGS.includes("behemoth-empire-review"), true);
+    assert.equal(HOMEPAGE_TOP_ROW_SLUGS.includes(slugs[0]), false);
   });
 });

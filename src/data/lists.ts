@@ -1,3 +1,24 @@
+import empireBestCover from "@/assets/remote/empire-best-2026-cover-empire-best-movies-2026.jpg.asset.json";
+import empireBest20Christophers from "@/assets/remote/empire-best-2026-20-the-christophers.jpg.asset.json";
+import empireBest19Pressure from "@/assets/remote/empire-best-2026-19-pressure.jpg.asset.json";
+import empireBest18Drama from "@/assets/remote/empire-best-2026-18-the-drama.jpg.asset.json";
+import empireBest17SpiderMan from "@/assets/remote/empire-best-2026-17-spider-man-brand-new-day.jpg.asset.json";
+import empireBest16Coyote from "@/assets/remote/empire-best-2026-16-coyote-vs-acme.jpg.asset.json";
+import empireBest15Rocky from "@/assets/remote/empire-best-2026-15-i-play-rocky.jpg.asset.json";
+import empireBest14LaBolaNegra from "@/assets/remote/empire-best-2026-14-la-bola-negra.jpg.asset.json";
+import empireBest13SecretAgent from "@/assets/remote/empire-best-2026-13-the-secret-agent.jpg.asset.json";
+import empireBest12Nirvanna from "@/assets/remote/empire-best-2026-12-nirvanna-the-band-the-show-the-movie.jpg.asset.json";
+import empireBest11Dune from "@/assets/remote/empire-best-2026-11-dune-part-three.jpg.asset.json";
+import empireBest10Primetime from "@/assets/remote/empire-best-2026-10-primetime.jpg.asset.json";
+import empireBest9WildHorse from "@/assets/remote/empire-best-2026-9-wild-horse-nine.jpg.asset.json";
+import empireBest8BoneTemple from "@/assets/remote/empire-best-2026-8-28-years-later-the-bone-temple.jpg.asset.json";
+import empireBest7HailMary from "@/assets/remote/empire-best-2026-7-project-hail-mary.jpg.asset.json";
+import empireBest6Wildwood from "@/assets/remote/empire-best-2026-6-wildwood.jpg.asset.json";
+import empireBest5Invite from "@/assets/remote/empire-best-2026-5-the-invite.jpg.asset.json";
+import empireBest4Everything from "@/assets/remote/empire-best-2026-4-you-can-see-everything.jpg.asset.json";
+import empireBest3CampMiasma from "@/assets/remote/empire-best-2026-3-teenage-sex-and-death-at-camp-miasma.jpg.asset.json";
+import empireBest2Obsession from "@/assets/remote/empire-best-2026-2-obsession.jpg.asset.json";
+import empireBest1Odyssey from "@/assets/remote/empire-best-2026-1-the-odyssey.jpg.asset.json";
 import oe_cover from "@/assets/remote/open-endings-cover.jpg.asset.json";
 import oe_shutter from "@/assets/remote/open-endings-shutter.jpg.asset.json";
 import oe_mulholland from "@/assets/remote/open-endings-mulholland.jpg.asset.json";
@@ -2757,6 +2778,181 @@ LucasArts'ın X-Wing uzay uçuş simülasyonu serisi "sevilen" değil, adeta tap
 ## Hangisiyle başlamalı?
 
 Işın kılıcı aksiyonu için **Jedi Outcast** ya da **Fallen Order**, devasa bir rol yapma destanı için **KOTOR**, uzay savaşı için **TIE Fighter** ve **Squadrons** öne çıkıyor. Strateji meraklıları **Empire at War**'a, arkadaşlarıyla eğlence arayanlar **LEGO Star Wars: The Skywalker Saga**'ya yönelebilir. Galaksinin en iyi hâlini tek oyunda görmek isteyenler içinse klasik tercih hâlâ **Battlefront II**.`,
+  },
+  {
+    slug: "empire-best-movies-2026-top-20",
+    title: "Empire’ın Seçimiyle 2026’nın En İyi 20 Filmi: The Odyssey Zirvede",
+    excerpt: "Christopher Nolan’ın destanından Curry Barker’ın sürpriz korkusuna, yılın büyük gişe filmlerinden bağımsız keşiflere: Empire editörlerinin 20 filmlik seçkisi.",
+    countdownBadge: "20 film seçkisi",
+    image: empireBestCover.url,
+    source: "Empire — December 10, 2026 — https://www.empireonline.com/movies/features/best-movies-2026/",
+    addedAt: "2026-12-19",
+    narrated: true,
+    body: `2026 sinemada büyük gösteriler, beklenmedik tür deneyleri ve yıllar sonra hatırlanacak performanslarla dolu bir yıl oldu. Empire editörlerinin oylarıyla oluşan bu seçki, 1 Ocak’tan itibaren Birleşik Krallık’ta gösterime giren filmleri esas alıyor ve yılın farklı sinema biçimlerini aynı sıralamada buluşturuyor.
+
+Listenin zirvesinde Christopher Nolan’ın The Odyssey’si var. Ancak seçki yalnızca büyük bütçeli yapımlardan ibaret değil: Kanada’dan çıkan tuhaf bir komedi, İspanya’dan kuir bir dönem draması, stop-motion bir fantastik ve yılın en çok konuşulan korku filmleri de üst sıralarda. İşte Empire’ın 20’den 1’e uzanan seçkisi.
+
+## 20. The Christophers
+
+![The Christophers](${empireBest20Christophers.url})
+
+Steven Soderbergh, emeklilik söylentilerine aldırmadan verimli ve yaratıcı çizgisini The Christophers ile sürdürüyor. Michaela Coel’in canlandırdığı yetenekli sahtekâr Lori, Ian McKellen’ın huysuz ressamı Julian Sklar’ın tamamlanmamış portrelerini gizlice bitirmek üzere işe alınıyor; ancak iki tarafın da kendi planları var.
+
+Film, sanat dünyası ve miras kavgası etrafında kurulan bir gerilimden çok, zekâlarını birbirine karşı kullanan iki karakterin giderek değişen ilişkisine odaklanıyor. Coel ile McKellen arasındaki karşıtlık, hikâyeyi hem keskin hem sıcak tutuyor. Empire seçkisinde özellikle McKellen’ın geç dönem performanslarından biri ve Coel’in onunla kurduğu güçlü denge öne çıkıyor.
+
+## 19. Pressure
+
+![Pressure](${empireBest19Pressure.url})
+
+Pressure, II. Dünya Savaşı’nın kaderini belirleyen Normandiya Çıkarması öncesinde, orduların hareketinden çok hava durumuna odaklanan sıra dışı bir gerilim. Andrew Scott’ın canlandırdığı İskoç meteorolog James Stagg, Normandiya’daki koşulları tahmin etmek ve tarihin akışını değiştirebilecek bir karar vermek zorunda.
+
+Film, haritalar ve hava raporları gibi durağan görünen malzemeyi büyük bir baskıya dönüştürüyor. Brendan Fraser’ın General Eisenhower’ı, Stagg’in inatçı ve titiz kişiliğiyle güçlü bir karşıtlık kuruyor. West End’de sahnelenen oyundan uyarlanan hikâye, savaş filmi kalıplarını kullanmak yerine bekleyişin, belirsizliğin ve sorumluluğun gerilimini öne çıkarıyor.
+
+## 18. The Drama
+
+![The Drama](${empireBest18Drama.url})
+
+Kristoffer Borgli’nin rahatsız edici komedi-dramı, evlenmek üzere olan Emma ile Charlie’nin ilişkisini tek bir itirafla sarsıyor. Zendaya ve Robert Pattinson’ın canlandırdığı çift, bir içki oyununda geçmişe dair şoke edici bir gerçeğin açığa çıkmasının ardından birbirlerine bakışlarını yeniden değerlendirmek zorunda kalıyor.
+
+The Drama, düşüncelerin eylemlerden daha az suçlayıcı olup olmadığını ve bir insanı en kötü anından bağımsız tanımanın mümkün olup olmadığını kurcalıyor. Borgli, bu ağır soruları sinir bozucu bir mizahla sarıyor; seyirci kahkaha atarken aynı zamanda karakterlerin yerinde olmaktan rahatsızlık duyuyor. Yılın en cesur ilişki hikâyelerinden biri.
+
+## 17. Spider-Man: Brand New Day
+
+![Spider-Man: Brand New Day](${empireBest17SpiderMan.url})
+
+Destin Daniel Cretton’ın yönettiği Brand New Day, Tom Holland’ı daha olgun ve New York’ta yalnız yaşayan bir Peter Parker olarak geri getiriyor. Polis telsizlerini takip eden, suçlularla mücadele eden Spider-Man için asıl zorluk bu kez maskenin ardındaki hayatla kahramanlık görevi arasında denge kurmak.
+
+Film, Peter’ın değişen güçlerini, Sadie Sink’in Jean Grey olarak katılışını ve MJ’le yarım kalan ilişkisinin sonuçlarını aynı hikâyede birleştiriyor. Hulk ve Punisher’ın da dahil olduğu kalabalık anlatıya rağmen Empire, filmin Spider-Man’e yeni bir dönem hissi verdiğini ve Marvel’a güçlü bir ivme kazandırdığını düşünüyor.
+
+## 16. Coyote Vs. Acme
+
+![Coyote Vs. Acme](${empireBest16Coyote.url})
+
+Bir zamanlar gösterime çıkmayacağı düşünülen Coyote Vs. Acme, Wile E. Coyote’nin başarısız planlarının arkasındaki şirkete dava açmasından beklenmedik ölçüde sıcak ve eğlenceli bir komedi çıkarıyor. Will Forte ile Lana Condor’un canlandırdığı avukatlar, çizgi dünyanın en şanssız karakterini mahkemede savunuyor.
+
+Film, Looney Tunes’un fizik kurallarını hiçe sayan mizahını korurken şirket gücüne ve başarısızlığa bakışıyla şaşırtıcı bir duygusallık kazanıyor. Slapstick sahnelerin ardında, pes etmeyen bir karakterin mücadelesi ve seyircinin yıllardır ona duyduğu sevgi var. Empire’a göre bu, serinin yıllar sonra gelen en iyi sinema çıkışlarından biri.
+
+## 15. I Play Rocky
+
+![I Play Rocky](${empireBest15Rocky.url})
+
+Peter Farrelly’nin filmi, Rocky’nin perdeye ulaşma sürecini ve Sylvester Stallone’un kendi yazdığı senaryoyla kariyerini değiştirmesini anlatıyor. Anthony Ippolito, genç Stallone’un konuşma biçimini ve vazgeçmeyen enerjisini taklit düzeyinde bırakmadan canlandırıyor.
+
+Hikâye, Rocky Balboa’nın ringdeki mazlum mücadelesiyle Stallone’un film endüstrisindeki gerçek mücadelesi arasında paralellikler kuruyor. I Play Rocky böylece yalnızca ünlü bir filmin yapım öyküsü değil, kendine inanmanın ve doğru fırsatı yaratmanın hikâyesi hâline geliyor. Duygusal ve ilham verici tonuyla seçkinin en seyirci dostu yapımlarından.
+
+## 14. La Bola Negra
+
+![La Bola Negra](${empireBest14LaBolaNegra.url})
+
+Javier Calvo ile Javier Ambrossi’nin İspanyolca filmi, 1932, 1937 ve 2017 arasında hareket ederek üç kuşağın hikâyesini birbirine bağlıyor. Federico García Lorca’nın yarım kalmış bir çalışmasından da beslenen anlatı, dışlanma, arzu ve tarihsel hafıza temalarını farklı zamanlarda yeniden kuruyor.
+
+Film, bir sosyal kulüpten eşcinsel olduğu söylentisiyle dışlanan genç adamı, İspanya İç Savaşı sırasında yeşeren bir ilişkiyi ve yıllar sonra aile geçmişini araştıran bir tarihçiyi izliyor. Empire, gösterişli görüntü yönetimini ve güçlü oyuncu topluluğunu öne çıkarırken Los Javis’in Cannes’daki yönetmenlik başarısının ardından uluslararası ilgiyi hak ettiğini belirtiyor.
+
+## 13. The Secret Agent
+
+![The Secret Agent](${empireBest13SecretAgent.url})
+
+Kleber Mendonça Filho, hafıza takıntısını bu kez 1977 Brezilya’sının diktatörlük atmosferine taşıyor. Wagner Moura’nın canlandırdığı Marcelo, geçmişinden kaçarken sessiz ve hesaplı davranmaya çalışan bir adam; çevresindeki baskı arttıkça onun sakinliği de gerilimin merkezine dönüşüyor.
+
+The Secret Agent, politik gerilimle patlayan şiddeti birleştirse de Recife’nin gündelik hayatını ve renkli karakterlerini de görünür kılıyor. Yaklaşık üç saatlik süresi, tarihin bastırılan parçalarının yeniden yüzeye çıkışını anlatan duygusal bir hikâyeye alan açıyor. Moura’nın kontrollü performansı filmin en güçlü dayanaklarından.
+
+## 12. Nirvanna The Band The Show The Movie
+
+![Nirvanna The Band The Show The Movie](${empireBest12Nirvanna.url})
+
+Matt Johnson ile Jay McCarrol’un kült Kanada komedisinin sinema devamı, 2008’de çekilmiş görüntüleri günümüz sahneleriyle birleştirerek hem teknik bir numara hem de kesintisiz bir zaman yolculuğu hikâyesi kuruyor. Filmin varlığı kadar, farklı dönemlerden gelen malzemeyi bu kadar doğal birleştirmesi de etkileyici.
+
+Nirvanna, büyük kahkahaları sokaklarda gerçek insanlarla karşılaşan karakterlerin plansız enerjisiyle besliyor. Zaman yolculuğu fikrini yalnızca bir bilimkurgu aracı olarak değil, dostluk ve büyüme hikâyesinin parçası olarak kullanıyor. Empire, filmin tuhaf, sevecen ve seyirciyle birlikte izlendiğinde çok daha güçlü olduğunu düşünüyor.
+
+## 11. Dune: Part Three
+
+![Dune: Part Three](${empireBest11Dune.url})
+
+Denis Villeneuve’ün üçlemeyi tamamlayan filmi, Dune: Messiah’dan serbest biçimde uyarlanan bir hikâyeyle yaklaşık yirmi yıl sonrasına geçiyor. Timothée Chalamet’nin Paul Atreides’i artık imparator; fakat iktidarı, kanlı bir suikast hikâyesi ve Chani’yle ilişkisi üzerinden giderek daha sancılı bir hâl alıyor.
+
+Villeneuve, devasa görüntüleri ve solucanlarla kurulan aksiyonu karakterlerin iç çatışmalarından ayırmıyor. Anya Taylor-Joy ile Robert Pattinson’ın katılımı da evrenin tuhaflığını büyütüyor. Empire, filmin seri içindeki yerinin uzun süre tartışılacağını kabul etse de üçlemeye görkemli ve cesur bir final yaptığını belirtiyor.
+
+## 10. Primetime
+
+![Primetime](${empireBest10Primetime.url})
+
+Robert Pattinson, Chris Hansen hakkındaki bu biyografik yapımda hem yapımcı hem de başrol olarak karşımıza çıkıyor. Televizyon programıyla tanınan Hansen’in karizmasını ve sınır tanımayan hırsını canlandırırken yüzeydeki çekiciliğin altında sürekli huzursuz bir enerji taşıyor.
+
+Merritt Wever’ın Hansen’i destekleyen yapımcısı ve Skyler Gisondo’nun operasyonlarda görev alan genç görünümlü oyuncusu, hikâyeye güçlü karşılıklar veriyor. Primetime, televizyonun eğlence ile etik arasındaki sınırını araştırırken Pattinson’ın risk alan oyunculuğunu merkeze koyuyor. Empire için bu, yılın en manyetik performanslarından biri.
+
+## 9. Wild Horse Nine
+
+![Wild Horse Nine](${empireBest9WildHorse.url})
+
+Martin McDonagh’ın 1970’lerde geçen politik kara komedisi, John Malkovich ile Sam Rockwell’i Paskalya Adası’nda bir araya getiriyor. Malkovich’in canlandırdığı yıpranmış CIA görevlisi, devam eden görevinden uzaklaşırken yanında bulunan meslektaşıyla hem uyum hem çatışma içinde.
+
+Adanın heykelleri ve geniş yeşil coğrafyası yalnızca fon değil; yaşlanma, görev ve feda duygusunu saran atmosferin parçası. McDonagh’ın alışıldık sivri diyalogları burada daha hüzünlü bir varoluş hikâyesine bağlanıyor. Malkovich’in kırılganlıkla kurnazlığı birleştiren oyunu ve Rockwell’in enerjisi filmin dengesini kuruyor.
+
+## 8. 28 Years Later: The Bone Temple
+
+![28 Years Later: The Bone Temple](${empireBest8BoneTemple.url})
+
+Nia DaCosta, Danny Boyle’un seriye dönüşünün ardından hikâyeyi daha karanlık ve duygusal bir yöne taşıyor. Alex Garland’ın senaryosu, Alfie Williams’ın canlandırdığı Spike’ın Jack O’Connell’ın Sir Lord Jimmy Crystal liderliğindeki gruba katılmasıyla yeni bir şiddet dünyasına giriyor.
+
+Filmin karşıt kutbunda ise Ralph Fiennes’ın Dr. Kelson’ı ile Samson adlı enfekte Alfa arasında gelişen beklenmedik ölçüde şefkatli ilişki var. Bu iki anlatı çizgisi birleştiğinde The Bone Temple, yalnızca sert bir kıyamet filmi değil, empatinin en zor koşullarda nasıl yeşerebileceğine dair bir hikâye kazanıyor.
+
+## 7. Project Hail Mary
+
+![Project Hail Mary](${empireBest7HailMary.url})
+
+Phil Lord ile Christopher Miller’ın canlı çekim yönetmenliğine dönüşü, Andy Weir’in uzay macerasını bilimkurgu, komedi, melodram ve dostluk hikâyesi arasında serbestçe dolaşan bir filme dönüştürüyor. Ryan Gosling’in Ryland Grace’i, dünyayı kurtarma görevindeki isteksiz kahraman olarak hem komik hem kırılgan.
+
+Göreve Rocky adlı uzaylı yaşam formu katıldığında film asıl duygusal merkezini buluyor. James Ortiz ve kukla ekibinin hayat verdiği Rocky ile Gosling arasındaki ilişki, büyük uzay gösterisini iki karakterin bağlantısına indiriyor. Empire, Project Hail Mary’yi yıllarca yeniden izlenebilecek sıcak bir bilimkurgu olarak değerlendiriyor.
+
+## 6. Wildwood
+
+![Wildwood](${empireBest6Wildwood.url})
+
+On altı yıllık yapım süreci ve titiz stop-motion işçiliği Wildwood’un başarısının yalnızca bir kısmı. Film, kaçırılan erkek kardeşini arayan Prue ile arkadaşı Curtis’in gizli bir büyülü dünyaya geçişini, tanıdık masal kalıplarından yeni krallıklar ve karakterler çıkaran bir fantastik maceraya çeviriyor.
+
+Prue ile Curtis’in yolculuğu çocuk filmlerinin güvenli sınırlarında kalmıyor; ölüm, karanlık ve kayıp da hikâyenin doğal parçaları. Carey Mulligan’ın Alexandra’sı ise kolayca nefret edilemeyecek, karmaşık bir karşı karakter. Görsel işçilik ile duygusal anlatı aynı ölçüde güçlü olduğu için Wildwood seçkide üst sıralara çıkıyor.
+
+## 5. The Invite
+
+![The Invite](${empireBest5Invite.url})
+
+Olivia Wilde’ın tek bir apartman dairesinde geçen komedisi, iki çiftin bir araya geldiği gecede ilişkilerin bastırılmış öfkelerini ve arzularını açığa çıkarıyor. Edward Norton, Penélope Cruz, Seth Rogen ve Wilde, karakterlerin savunmaları çözüldükçe komedi ile rahatsızlık arasındaki dengeyi koruyor.
+
+The Invite, uzun süreli ilişkilerde kaybolan yakınlığı ve insanların yeniden birbirlerini keşfedip keşfedemeyeceğini araştırıyor. Tek mekân, Wilde’ın elinde teatral bir sınırlılık değil, giderek genişleyen bir duygusal alan hâline geliyor. Devonté Hynes’in viyolonsel ağırlıklı müziği de konuşmaların ritmini tamamlıyor.
+
+## 4. You Can See Everything
+
+![You Can See Everything](${empireBest4Everything.url})
+
+Lance Oppenheim ile Nathan Fielder’ın Elizabeth Holmes belgeseli, yılın en çok konuşulan ve en çok merak edilen yapımlarından biri oldu. Ancak You Can See Everything, yoğun ilginin ötesine geçerek dolandırıcılık hikâyesini gerçeklik, performans ve kişisel anlatı üzerine katmanlı bir incelemeye dönüştürüyor.
+
+Yaklaşık üç saatlik film, Holmes’un sözlerini ve kamuya sunduğu kişiliği doğrudan yargılamak yerine seyircinin bakışını sürekli sorgulatıyor. Belgesel ile kurmaca arasındaki gerilim, hikâyenin anlatılma biçimini de konunun kendisi kadar önemli kılıyor. Empire’ın üst sıralara taşıdığı bu yapım, yılın en zihin açıcı sinema deneyimlerinden.
+
+## 3. Teenage Sex And Death At Camp Miasma
+
+![Teenage Sex And Death At Camp Miasma](${empireBest3CampMiasma.url})
+
+Jane Schoenbrun’un üçüncü filmi, popüler kültür, gerçeküstücülük ve duygusal psikodramı yine kendine özgü bir dille birleştiriyor. Hannah Einbinder’ın canlandırdığı bağımsız yönetmen, eski bir slasher serisini yeniden canlandırmak için orijinal filmin çekildiği kulübeye gidiyor.
+
+Burada Gillian Anderson’ın unutulmuş yıldızı Billy Presley’le kurduğu ilişki, filmi gizemli ve baştan çıkarıcı bir kabusa dönüştürüyor. Camp Miasma, korku türünün kalıplarını kullanırken kimlik, arzu ve yaratıcılık hakkında kişisel bir hikâye anlatıyor. Empire, filmin başka yönetmenlere benzetilse de sonuçta yalnızca Schoenbrun’a ait bir dünya kurduğunu söylüyor.
+
+## 2. Obsession
+
+![Obsession](${empireBest2Obsession.url})
+
+Curry Barker’ın korku filmi, klasik “dileklerin korkunç biçimde gerçekleşmesi” fikrini çağdaş bir kabusa çeviriyor. Michael Johnston’ın canlandırdığı Bear, hoşlandığı Nikki’nin kendisini herkesten çok sevmesini diliyor; Inde Navarrette’in Nikki’si bu arzunun ardından sevgiyi ürkütücü bir saplantıya dönüştürüyor.
+
+Obsession, izleyiciyi hızlı ve sert bir korku yolculuğuna çıkarırken rıza, zorlayıcı kontrol ve duygusal olgunlaşmamışlık üzerine rahatsız edici sorular soruyor. Filmin gücü yalnızca şiddetinden değil, romantik bir dileğin nasıl giderek bir hapishaneye dönüştüğünü göstermesinden geliyor. Empire onu yılın anında klasiğe dönüşen korku filmlerinden sayıyor.
+
+## 1. The Odyssey
+
+![The Odyssey](${empireBest1Odyssey.url})
+
+Christopher Nolan, Oppenheimer’ın ardından daha küçük bir projeye yönelmek yerine Homeros’un destanını dev IMAX ölçeğinde beyazperdeye taşıyor. Matt Damon’ın Odysseus’u, Truva Savaşı’nın ardından evine dönmeye çalışırken denizler, kayalıklar, mağaralar ve kaleler arasında zorlu bir yolculuğa çıkıyor.
+
+The Odyssey, Cyclops ve Sirenler gibi fantastik unsurları gerçek mekânlarla ve fiziksel sinema numaralarıyla elle tutulur bir dünyaya yerleştiriyor. Kalabalık yıldız kadrosuna ve büyük aksiyonuna rağmen asıl etkisini finaldeki duygusal hesaplaşmayla bırakıyor. Empire’ın zirve tercihi, Nolan’ın destansı gösteriyi Odysseus’un eylemlerinin bedeliyle birleştirmesinden geliyor.
+
+Seçki, 2026’nın sinema çeşitliliğini de hatırlatıyor: The Odyssey gibi büyük bir gösteri ile Obsession gibi sert bir bağımsız korku, Wildwood’un el işçiliği ile The Secret Agent’ın tarihsel hafızası aynı listede yer bulabiliyor. Empire’ın sıralaması tartışmaya açık olsa da yılın izleme listesi için güçlü bir başlangıç sunuyor.`,
   },
 ];
 

@@ -10,10 +10,10 @@ export const HOMEPAGE_TOP_ROW_LIST_SLUG = "best-star-wars-games-ever-ranked";
 
 // The four small cards shown beside the top row's lead story, in shown order.
 export const HOMEPAGE_TOP_ROW_SLUGS = [
+  "empire-best-movies-2026-top-20",
   "hunger-games-sunrise-on-the-reaping-554-million-box-office",
   "the-odyssey-nolan-pattinson-beggars-line-1-8-billion",
   "behemoth-empire-review",
-  "blade-runner-2099-ridley-scott-series-vision",
 ];
 
 // Kırmızı Fenerler gave its top-row slot to the Star Wars games list and drops

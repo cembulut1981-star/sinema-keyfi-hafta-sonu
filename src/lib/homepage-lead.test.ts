@@ -33,11 +33,12 @@ test("Nocturne takes the third lead row without displacing the first two", () =>
   assert.equal(rows[1].center.reviewSlug, "metallica-life-burns-faster-sphere-review");
 });
 
-test("the two new film stories take the first compact slots", () => {
+test("the new list leads the compact cards and the film stories keep their order", () => {
   const topRow = HOMEPAGE_TOP_ROW_SLUGS.map((slug) => findArticleBySlug(ARTICLES, slug));
   assert.ok(topRow.every(Boolean), "every top-row slug must resolve to a story");
-  assert.equal(topRow[0]?.newsSlug, "hunger-games-sunrise-on-the-reaping-554-million-box-office");
-  assert.equal(topRow[1]?.newsSlug, "the-odyssey-nolan-pattinson-beggars-line-1-8-billion");
+  assert.equal(topRow[0]?.listSlug, "empire-best-movies-2026-top-20");
+  assert.equal(topRow[1]?.newsSlug, "hunger-games-sunrise-on-the-reaping-554-million-box-office");
+  assert.equal(topRow[2]?.newsSlug, "the-odyssey-nolan-pattinson-beggars-line-1-8-billion");
   assert.equal(topRow.some((a) => a!.newsSlug === HOMEPAGE_FEED_SWAP_SLUG), false);
 });
 

@@ -343,7 +343,6 @@ Netflix’e geçiş, filmi ilk gösteriminde kaçıran ABD izleyicilerine yeni b
   },
   {
     slug: "robert-pattinson-james-bond-casting-analysis",
-    addedAt: "2026-11-20",
     narrated: true,
     title: "Şık, Cesur, Tuhaf: Robert Pattinson’ın Bond Seçimi 007 İçin Ne Anlama Geliyor?",
     excerpt: "Robert Pattinson resmen yeni James Bond. Batman ve Mickey 17 yıldızının Denis Villeneuve’ün 007’sine getireceği şey, serinin alışık olmadığı türden bir tuhaflık olabilir.",

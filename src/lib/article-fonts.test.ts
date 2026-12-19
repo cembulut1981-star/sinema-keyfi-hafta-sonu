@@ -12,7 +12,7 @@ describe("editorial serif bodies on the five newest posts", () => {
     assert.deepEqual(
       [...SERIF_BODY_SLUGS].sort(),
       [
-        "blade-runner-2099-ridley-scott-series-vision",
+        "empire-best-movies-2026-top-20",
         "spider-man-brand-new-day-netflix-december-29",
         "hunger-games-sunrise-on-the-reaping-554-million-box-office",
         "the-odyssey-nolan-pattinson-beggars-line-1-8-billion",
@@ -29,7 +29,7 @@ describe("editorial serif bodies on the five newest posts", () => {
   });
 
   test("serif posts render in the larger serif body", () => {
-    const css = articleProseFor("blade-runner-2099-ridley-scott-series-vision");
+    const css = articleProseFor("empire-best-movies-2026-top-20");
     assert.equal(css, articleProseSerif);
     assert.ok(css.includes("font-serif-body"));
     assert.ok(css.includes("text-[19px]"));

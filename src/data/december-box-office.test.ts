@@ -16,7 +16,8 @@ test("three requested film cards appear once in the first homepage row", () => {
   const sides = HOMEPAGE_TOP_ROW_SLUGS.map((slug) => findArticleBySlug(ARTICLES, slug)).filter((a): a is NonNullable<typeof a> => Boolean(a));
   const { rows } = homepageLeadRows(lead, undefined, undefined, sides, [], ARTICLES);
   assert.equal(rows[0]?.center.newsSlug, slugs[0]);
-  assert.deepEqual(rows[0]?.sides.slice(0, 2).map((a) => a.newsSlug), slugs.slice(1));
+  assert.equal(rows[0]?.sides[0]?.listSlug, "empire-best-movies-2026-top-20");
+  assert.deepEqual(rows[0]?.sides.slice(1, 3).map((a) => a.newsSlug), slugs.slice(1));
   for (const slug of slugs) {
     assert.equal(rows.flatMap((r) => [r.center, ...r.sides]).filter((a) => a.newsSlug === slug).length, 1);
   }
